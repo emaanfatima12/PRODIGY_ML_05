@@ -1,2 +1,3 @@
 # PRODIGY_ML_05
- An ML Model that can accurately recognize food items and estimate their calorie content.
+ A ML model that can accurately recognize food items from images and estimate their calorie content, enabling users to track their dietary intake and make informed food choices.
+Dataset : https://www.kaggle.com/datasets/vermaavi/food11
